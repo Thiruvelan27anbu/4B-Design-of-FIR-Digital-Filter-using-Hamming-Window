@@ -137,8 +137,6 @@ plot(w_freq, H_dB); xtitle('Magnitude Response', 'Normalized Frequency', 'Magnit
 # OUTPUT: 
 <img width="1917" height="891" alt="image" src="https://github.com/user-attachments/assets/557a21ec-e694-409d-a2fb-edc5ee45aecc" />
 
-# RESULT 
-Thus design of BAND STOP FIR digital filter using-Hamming-Window waveforms were plotted and output was verified.
 
 
 
